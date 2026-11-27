@@ -1,6 +1,6 @@
 # Project Purpose
 
-"Evolving Home" (EvoHome) is an exemplar for Lifelong Learning in the smart home domain. The exemplar consists of a simulator for occupancy sensors in a building in which persons move around according to daily schedule and preferences. 
+"Evolving Home" (EvoHome) is an exemplar for Lifelong Learning in the Smart Home domain. The exemplar consists of a simulator for occupancy sensors in a building in which persons move around according to daily schedule and preferences. 
 
 The main aim of the exemplar is to enable researchers to evaluate their Lifelong Learning approaches in a new domain that includes both sudden and incremental data drift. The simulation allows for the recording of datasets that can be used to evaluate machine learning models and their adaptation. Machine Learning models and adaptation mechanisms can also be implemented directly in the exemplar in order to measure their accuracy and prediction / adaptation duration within the framework.
 
